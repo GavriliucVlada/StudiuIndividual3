@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane fx:id="root" alignment="CENTER" minWidth="-Infinity"  xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="md.ceiti.retailmusic.RegisterController">
+
+    <Pane fx:id="bubbleLayer" />
+
+
+
+    <VBox fx:id="registerContainer" alignment="CENTER" spacing="50">
+
+        <Label fx:id="createAccountLabel" text="Create Account" />
+
+        <HBox fx:id="registerHBox" alignment="CENTER" spacing="40">
+
+            <VBox fx:id="registerVBox1" spacing="20">
+                <TextField fx:id="usernameField" promptText="Username" />
+                <TextField fx:id="firstnameField" promptText="First name" />
+                <TextField fx:id="lastnameField" promptText="Last name" />
+                <DatePicker fx:id="dobPicker" />
+            </VBox>
+
+            <VBox fx:id="registerVBox2" spacing="20">
+                <ComboBox fx:id="genderBox" prefHeight="25.0" prefWidth="134.0" />
+                <TextField fx:id="phoneField" promptText="Phone number" />
+                <TextField fx:id="emailField" promptText="Email" />
+                <PasswordField fx:id="passwordField" promptText="Password" />
+            </VBox>
+
+        </HBox>
+
+        <HBox alignment="CENTER" spacing="100">
+            <Button fx:id="createAccButton" onAction="#Register" text="Create Account" />
+            <Button fx:id="LogInButton" onAction="#GoToLogIn" text="Log In" />
+        </HBox>
+
+    </VBox>
+
+
+</StackPane>

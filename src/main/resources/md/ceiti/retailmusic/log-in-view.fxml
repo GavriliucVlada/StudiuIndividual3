@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane fx:id="root" alignment="CENTER" minWidth="-Infinity"  xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="md.ceiti.retailmusic.LogInController">
+
+
+    <Pane fx:id="bubbleLayer" />
+
+
+
+
+
+    <VBox fx:id="logInContainer" alignment="CENTER" spacing="50">
+
+        <Label fx:id="logInLabel" text="Log In" />
+
+        <VBox fx:id="logInVbox" spacing="20" alignment="CENTER">
+            <TextField fx:id="usernameField" promptText="Username" />
+            <PasswordField fx:id="passwordField" promptText="Password" />
+        </VBox>
+
+        <HBox alignment="CENTER" spacing="30">
+            <Button fx:id="log" onAction="#Log" text="Log In" />
+            <Button fx:id="create" onAction="#Create" text="Create" />
+        </HBox>
+
+    </VBox>
+
+
+</StackPane>

@@ -1,0 +1,78 @@
+#root {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #5E0014,
+            #220618,
+            #080B1A
+        );
+    -fx-font-family: "Berlin Sans FB";
+}
+#topBar {
+    -fx-background-color: #3D0C1F;
+}
+#logoPart {
+    -fx-background-color: #220618;
+    -fx-padding: 15 50 15 50;
+    -fx-min-width: 270;
+    -fx-max-width: 270;
+}
+#bar, #name {
+    -fx-text-fill: #FBA083;
+    -fx-font-size: 20;
+    -fx-font-family: "Baskerville Old Face";
+}
+#topMenuPart {
+    -fx-min-width: 910;
+    -fx-max-width: 910;
+    -fx-pref-width: 910;
+    -fx-padding: 0 0 0 40;
+}
+#latestButton, #resourcesButton, #supportButton {
+    -fx-text-fill: #FBA083;
+    -fx-font-size: 12;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-min-width: 100;
+}
+#latestButton:hover, #resourcesButton:hover, #supportButton:hover {
+    -fx-text-fill: #FF8F6B;
+    -fx-font-size: 13;
+}
+
+#userButton {
+    -fx-text-fill: #FBA083;
+    -fx-font-size: 17;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-family: "Baskerville Old Face";
+}
+#userButton:hover {
+    -fx-text-fill: FF8F6B;
+    -fx-font-size: 18;
+}
+#leftMenu {
+    -fx-background-color: #220618;
+    -fx-min-width: 270;
+    -fx-max-width: 270;
+    -fx-padding: 40 20 40 20;
+
+}
+#stringsButton, #woodwindsButton, #brassButton, #percussionButton, #keyboardButton, #electronicInstrumentButton {
+    -fx-text-fill: #FBA083;
+    -fx-font-size: 13;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-min-height: 30;
+    -fx-max-height: 30;
+}
+#stringsButton:hover, #woodwindsButton:hover, #brassButton:hover, #percussionButton:hover, #keyboardButton:hover, #electronicInstrumentButton:hover {
+    -fx-text-fill: FF8F6B;
+    -fx-font-size: 14;
+}
+#b1, #b2, #b3, #b4, #b5, #b6 {
+    -fx-background-color: #080B1A;
+    -fx-padding: 5 10 5 10;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-min-height: 30;
+}

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="md.ceiti.retailmusic.Home"
+            fx:id="root" prefHeight="400.0" prefWidth="600.0">
+
+    <top>
+        <HBox fx:id="topBar" spacing="40" alignment="CENTER_LEFT">
+
+            <HBox fx:id="logoPart" spacing="10" alignment="CENTER_LEFT">
+                <ImageView fx:id="logoImage" fitHeight="40" fitWidth="50"/>
+                <Label fx:id="bar" text="|"/>
+                <Label fx:id="name" text="ToneCraft"/>
+            </HBox>
+
+            <HBox fx:id="topMenuPart" spacing="30" alignment="CENTER_LEFT">
+                <Button fx:id="latestButton" text="LATEST"/>
+                <Button fx:id="resourcesButton" text="RESOURCES"/>
+                <Button fx:id="supportButton" text="SUPPORT"/>
+            </HBox>
+
+            <HBox fx:id="topMenuUserPart" spacing="2" alignment="CENTER_RIGHT">
+                <ImageView fx:id="userImage" fitHeight="45" fitWidth="45"/>
+                <Button fx:id="userButton" text="user"/>
+
+            </HBox>
+
+        </HBox>
+    </top>
+
+    <left>
+
+        <VBox fx:id="leftMenu" alignment="TOP_LEFT" spacing="10">
+
+            <HBox fx:id="b1">
+                <Button fx:id="stringsButton" text="STRINGS"/>
+
+            </HBox>
+
+            <HBox fx:id="b2">
+                <Button fx:id="woodwindsButton" text="WOODWINDS"/>
+
+            </HBox>
+
+            <HBox fx:id="b3">
+                <Button fx:id="brassButton" text="BRASS"/>
+
+            </HBox>
+
+            <HBox fx:id="b4">
+                <Button fx:id="percussionButton" text="PERCUSSION"/>
+
+            </HBox>
+
+            <HBox fx:id="b5">
+                <Button fx:id="keyboardButton" text="KEYBOARD"/>
+
+            </HBox>
+
+            <HBox fx:id="b6">
+                <Button fx:id="electronicInstrumentButton" text="ELECTRONIC INSTRUMENTS"/>
+
+            </HBox>
+
+
+
+
+            <Region fx:id="spacer" VBox.vgrow="ALWAYS"/>
+
+            <VBox alignment="BOTTOM_CENTER" spacing="20">
+
+                <padding>
+                    <Insets top="20" right="20" bottom="20" left="20"/>
+                </padding>
+
+                <Button fx:id="favButton" style="-fx-background-color: transparent;">
+                    <graphic>
+                        <ImageView fx:id="favIcon" fitHeight="32" fitWidth="32" pickOnBounds="true"/>
+                    </graphic>
+                </Button>
+
+                <Button fx:id="cartButton" style="-fx-background-color: transparent;">
+                    <graphic>
+                        <ImageView fx:id="cartIcon" fitHeight="32" fitWidth="32" pickOnBounds="true"/>
+                    </graphic>
+                </Button>
+            </VBox>
+
+
+        </VBox>
+
+
+
+
+    </left>
+
+    <center>
+
+        <StackPane fx:id="mainPane">
+
+
+        </StackPane>
+
+
+    </center>
+
+
+</BorderPane>

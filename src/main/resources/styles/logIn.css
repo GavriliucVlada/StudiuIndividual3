@@ -1,0 +1,42 @@
+#root {
+    -fx-background-color: #171C30;
+    -fx-padding: 250 140 250 140;
+    -fx-font-family: "Berlin Sans FB";
+}
+#logInContainer {
+    -fx-background-color: #37415A;
+    -fx-padding: 50 40 50 40;
+    -fx-border-radius: 40;
+    -fx-background-radius: 40;
+    -fx-max-width: 500;
+}
+#logInLabel {
+    -fx-font-family: "Baskerville Old Face";
+    -fx-text-fill: #F6A084;
+    -fx-font-size: 33;
+    -fx-font-weight: 700;
+}
+
+
+.text-field, .password-field {
+    -fx-text-fill: #B09781;
+    -fx-background-color: #171C30;
+    -fx-min-width: 330;
+    -fx-max-width: 330;
+    -fx-pref-height: 40;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 6;
+}
+#log, #create {
+    -fx-font-family: "Baskerville Old Face";
+    -fx-background-color: #171C30;
+    -fx-text-fill: #F6A084;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-size: 22;
+    -fx-min-width: 150;
+}
+#log:hover, #create:hover {
+    -fx-background-color: #57192E;
+}

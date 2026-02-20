@@ -1,0 +1,40 @@
+#root {
+    -fx-background-color: #171C30;
+    -fx-padding: 200 100 200 100;
+    -fx-font-family: "Berlin Sans FB";
+}
+#registerContainer {
+    -fx-background-color: #37415A;
+    -fx-padding: 50 40 50 40;
+    -fx-border-radius: 40;
+    -fx-background-radius: 40;
+    -fx-max-width: 700;
+}
+.text-field, .password-field, .combo-box, .date-picker {
+    -fx-text-fill: #B09781;
+    -fx-background-color: #171C30;
+    -fx-pref-width: 250;
+    -fx-pref-height: 40;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 6;
+}
+#createAccButton, #LogInButton {
+    -fx-font-family: "Baskerville Old Face";
+    -fx-background-color: #171C30;
+    -fx-text-fill: #F6A084;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-size: 22;
+    -fx-min-width: 200;
+    -fx-transition: 10;
+}
+#createAccButton:hover, #LogInButton:hover {
+    -fx-background-color: #57192E;
+}
+#createAccountLabel {
+    -fx-font-family: "Baskerville Old Face";
+    -fx-text-fill: #F6A084;
+    -fx-font-size: 33;
+    -fx-font-weight: 700;
+}
